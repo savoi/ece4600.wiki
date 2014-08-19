@@ -1,6 +1,6 @@
 Welcome to the ece4600 wiki!
 
-* Overview
+* [Overview](/overview)
 
 * Requirements
 
