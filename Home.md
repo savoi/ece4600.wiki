@@ -1,4 +1,4 @@
-Welcome to the ece4600 wiki!
+ECE 4600 Group Design Project: RoboCup Rescue Wiki
 
 * [Overview](/savoi/ece4600/wiki/Overview/)
 
