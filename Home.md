@@ -1,6 +1,6 @@
 Welcome to the ece4600 wiki!
 
-* [Overview](/savoi/ece4600/Wiki/overview)
+* [Overview](/savoi/ece4600/wiki/Overview/)
 
 * Requirements
 
