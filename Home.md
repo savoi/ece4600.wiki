@@ -1,9 +1,13 @@
 Welcome to the ece4600 wiki!
 
-Overview
-Requirements
-Technical Specifications
-Components / Modules
+* Overview
+
+* Requirements
+
+* Technical Specifications
+
+* Components / Modules
+
     - Chassis
     - Power System
     - Batteries
@@ -11,5 +15,7 @@ Components / Modules
     - Vision
     - User Interface / Control
     - OS
-Software Architecture
-Operating Manual
+
+* Software Architecture
+
+* Operating Manual
