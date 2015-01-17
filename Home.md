@@ -15,7 +15,7 @@ ECE 4600: RoboCup Rescue Wiki
     - Communications
     - Vision
     - User Interface / Control
-    - OS
+    - [OS](/savoi/ece4600/wiki/OS/)
 
 * Software Architecture
 
