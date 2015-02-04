@@ -12,7 +12,7 @@ ECE 4600: RoboCup Rescue Wiki
     - Chassis
     - Power System
     - Batteries
-    - Communications
+    - [Communications](/savoi/ece4600/wiki/Communications/)
     - Vision
     - User Interface / Control
     - [OS](/savoi/ece4600/wiki/OS/)
