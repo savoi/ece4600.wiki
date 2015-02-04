@@ -32,7 +32,7 @@ Add the following to `/etc/network/interfaces`.
 	
 Acquire an IP address:
 
-	sudo dhclient -v wlan0
+	$ sudo dhclient -v wlan0
 	
 A restart of the UDOO may be required.
 
