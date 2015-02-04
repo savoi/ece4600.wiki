@@ -37,7 +37,7 @@ Acquire an IP address:
 A restart of the UDOO may be required.
 
 
-* To obtain a list of networks within range:
+To obtain a list of networks within range:
 
 	$ sudo iwlist wlan0 scan
  
