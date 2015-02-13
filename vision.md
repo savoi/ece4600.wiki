@@ -6,8 +6,8 @@ provide the operator with a view of their surroundings. Footage is
 streamed back to the operator station via WiFi.
 
 gstreamer is used to set up the stream connection. For a light
-introduction on gstreamer, see 
-[1](http://www.z25.org/static/_rd_/videostreaming_intro_plab/).
+introduction, read this
+[gstreamer tutorial](http://www.z25.org/static/_rd_/videostreaming_intro_plab/).
 
 The operator station uses a VLC wrapper library to playback the
 streams. In order to stream from gstreamer to VLC, an 
