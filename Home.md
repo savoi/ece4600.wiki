@@ -17,6 +17,6 @@ ECE 4600: RoboCup Rescue Wiki
     - User Interface / Control
     - [OS](/savoi/ece4600/wiki/OS/)
 
-* [Software Architecture](architecture.md)
+* [Software Architecture](/savoi/ece4600/wiki/Architecture/)
 
 * Operating Manual
